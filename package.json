@@ -1,0 +1,26 @@
+{
+  "name": "pi-auto-session-name",
+  "version": "0.1.0",
+  "description": "Pi extension that automatically names sessions",
+  "license": "MIT",
+  "type": "module",
+  "keywords": [
+    "pi-package"
+  ],
+  "pi": {
+    "extensions": [
+      "./index.ts"
+    ]
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "check": "bun build index.ts --external '*' --outdir /tmp/pi-auto-name-build"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "devDependencies": {
+    "@earendil-works/pi-coding-agent": "^1.10.0",
+    "typescript": "^5.9.0"
+  }
+}
